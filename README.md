@@ -1,5 +1,3 @@
-# Skyrocket String replacer
-
 # Skyrocket String Replacer
 
 A DOM-aware WordPress plugin that replaces visible text strings on published pages using plain text or Regular Expressions (Regex), while safely ignoring HTML markup, CSS classes, attributes, and JavaScript. Supports optional CSS class context filtering and provides a clean settings UI under **Settings > Skyrocket String Replacer**.
