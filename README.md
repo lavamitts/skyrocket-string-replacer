@@ -47,7 +47,7 @@ A DOM-aware WordPress plugin that replaces visible text strings on published pag
 * **PHP:** Requires PHP 7.4+ (8.x recommended) with `ext-dom` and `libxml` enabled.
 * **Caching Note:** Because replacements run on rendered HTML output, clear any page or full-site cache after updating or removing rules.
 
-## License
+## Licence
 
 GPL-2.0+
 
@@ -66,7 +66,3 @@ After installing the Composer dependencies, run the following command from the p
 This builds the release candidate, preparing a distributable version of the plugin without requiring the development dependency structure to be included in the release.
 
 The resulting distribution package is intended for installation through the standard WordPress plugin installation process.
-
-## Licence
-
-See the repository for licensing information.
